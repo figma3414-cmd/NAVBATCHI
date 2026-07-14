@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Local databases
+database.db
+database.db-journal
+
+# Environment variables
+.env
+.env.production
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
